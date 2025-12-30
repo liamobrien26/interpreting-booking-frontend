@@ -1,6 +1,8 @@
 // Import React (needed for JSX)
 import React from 'react';
 
+import './index.css';
+
 // Import ReactDOM to attach React to the browser DOM
 import ReactDOM from 'react-dom/client';
 
